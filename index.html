@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fashion Hub - Gen Z streetwear and styling clothing store. Shop bold, modern fashion.">
+  <title>Fashion Hub | Gen Z Streetwear</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-text">FASHION HUB</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">FASHION HUB</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">About</a>
+      <button class="nav-cart" id="cartBtn" aria-label="Cart">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="heroSection">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow pink"></div>
+    <div class="hero-glow purple"></div>
+    <div class="hero-content">
+      <span class="hero-badge">✨ NEW COLLECTION 2026</span>
+      <h1>Redefine Your<br><span class="gradient-text">Street Style</span></h1>
+      <p>Bold fits, fresh drops, and unapologetic vibes. Fashion Hub is where Gen Z comes to slay.</p>
+      <div class="hero-buttons">
+        <a href="shop.html" class="btn btn-primary">Shop Now →</a>
+        <a href="contact.html" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <!-- Floating elements for anti-gravity -->
+    <div class="float-element draggable" data-float="true" style="width:60px;height:60px;background:linear-gradient(135deg,#ff2d55,#7b2dff);top:20%;left:15%;opacity:0.6;"></div>
+    <div class="float-element draggable" data-float="true" style="width:40px;height:40px;background:linear-gradient(135deg,#00e5ff,#7b2dff);top:30%;right:20%;opacity:0.5;"></div>
+    <div class="float-element draggable" data-float="true" style="width:80px;height:80px;background:linear-gradient(135deg,#ffe14d,#ff2d55);bottom:25%;left:10%;opacity:0.4;border-radius:30%;"></div>
+    <div class="float-element draggable" data-float="true" style="width:50px;height:50px;background:linear-gradient(135deg,#7b2dff,#00e5ff);top:60%;right:12%;opacity:0.5;"></div>
+    <div class="float-element draggable" data-float="true" style="width:35px;height:35px;background:var(--accent-pink);top:15%;right:35%;opacity:0.4;"></div>
+    <div class="float-element draggable" data-float="true" style="width:55px;height:55px;background:linear-gradient(135deg,#00e5ff,#ffe14d);bottom:35%;right:30%;opacity:0.45;border-radius:40%;"></div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span class="marquee-item">STREETWEAR <span>★</span></span>
+      <span class="marquee-item">HOODIES <span>★</span></span>
+      <span class="marquee-item">VINTAGE <span>★</span></span>
+      <span class="marquee-item">GRAPHIC TEES <span>★</span></span>
+      <span class="marquee-item">CARGO <span>★</span></span>
+      <span class="marquee-item">SNEAKERS <span>★</span></span>
+      <span class="marquee-item">STREETWEAR <span>★</span></span>
+      <span class="marquee-item">HOODIES <span>★</span></span>
+      <span class="marquee-item">VINTAGE <span>★</span></span>
+      <span class="marquee-item">GRAPHIC TEES <span>★</span></span>
+      <span class="marquee-item">CARGO <span>★</span></span>
+      <span class="marquee-item">SNEAKERS <span>★</span></span>
+    </div>
+  </div>
+
+  <!-- Featured Products -->
+  <section class="section" id="featured">
+    <h2 class="section-title fade-in">🔥 Trending Now</h2>
+    <p class="section-sub fade-in">The hottest pieces everyone's wearing this season.</p>
+    <div class="featured-grid" id="featuredGrid">
+      <!-- Filled by JS -->
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section" style="padding:60px 40px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;max-width:900px;margin:0 auto;text-align:center;">
+      <div class="fade-in">
+        <div style="font-family:var(--font-heading);font-size:2.5rem;font-weight:700;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">50K+</div>
+        <div style="color:var(--text-secondary);font-size:0.9rem;margin-top:6px;">Happy Customers</div>
+      </div>
+      <div class="fade-in">
+        <div style="font-family:var(--font-heading);font-size:2.5rem;font-weight:700;background:var(--gradient-cyan);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">200+</div>
+        <div style="color:var(--text-secondary);font-size:0.9rem;margin-top:6px;">Unique Designs</div>
+      </div>
+      <div class="fade-in">
+        <div style="font-family:var(--font-heading);font-size:2.5rem;font-weight:700;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">15+</div>
+        <div style="color:var(--text-secondary);font-size:0.9rem;margin-top:6px;">Countries Shipped</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">FASHION HUB</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">About</a>
+    </div>
+    <p class="footer-copy">© 2026 Fashion Hub. All rights reserved. Drip responsibly. 💧</p>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Anti-Gravity Toggle -->
+  <button class="antigravity-toggle" id="antigravityBtn" title="Toggle Anti-Gravity">🚀</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/antigravity.js"></script>
+
+  <!-- Voiceflow Chatbot Widget -->
+  <script type="text/javascript">
+    (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '69f1fb5908cd0b1922db2e2e' },
+          url: 'https://general-runtime.voiceflow.com',
+          versionID: 'production',
+          voice: {
+            url: "https://runtime-api.voiceflow.com"
+          }
+        });
+      }
+      v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+    })(document, 'script');
+  </script>
+</body>
+</html>

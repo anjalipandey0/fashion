@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop the latest Gen Z streetwear at Fashion Hub. Hoodies, tees, cargo and more.">
+  <title>Shop | Fashion Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-text">SHOP</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">FASHION HUB</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="contact.html">About</a>
+      <button class="nav-cart" id="cartBtn" aria-label="Cart">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Shop Hero -->
+  <section class="shop-hero">
+    <div class="hero-glow pink" style="width:400px;height:400px;top:-50px;right:-50px;"></div>
+    <h1 class="section-title" style="margin-bottom:8px;">The Drop 🔥</h1>
+    <p class="section-sub" style="margin-bottom:40px;">Filter by vibe. Add to cart. Look fire.</p>
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="hoodies">Hoodies</button>
+      <button class="filter-btn" data-filter="tshirts">T-Shirts</button>
+      <button class="filter-btn" data-filter="streetwear">Streetwear</button>
+      <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+      <button class="filter-btn" data-filter="accessories">Accessories</button>
+    </div>
+  </section>
+
+  <!-- Shop Grid -->
+  <section class="section" style="padding-top:0;">
+    <div class="shop-grid" id="shopGrid">
+      <!-- Filled by JS -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-logo">FASHION HUB</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">About</a>
+    </div>
+    <p class="footer-copy">© 2026 Fashion Hub. All rights reserved. Drip responsibly. 💧</p>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Anti-Gravity Toggle -->
+  <button class="antigravity-toggle" id="antigravityBtn" title="Toggle Anti-Gravity">🚀</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/antigravity.js"></script>
+
+  <!-- Voiceflow Chatbot Widget -->
+  <script type="text/javascript">
+    (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '69f1fb5908cd0b1922db2e2e' },
+          url: 'https://general-runtime.voiceflow.com',
+          versionID: 'production',
+          voice: {
+            url: "https://runtime-api.voiceflow.com"
+          }
+        });
+      }
+      v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+    })(document, 'script');
+  </script>
+</body>
+</html>
